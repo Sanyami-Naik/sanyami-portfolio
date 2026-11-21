@@ -9,7 +9,7 @@ import "./App.css";
 const profile = {
   name: "Sanyami Naik",
   role: "Software Engineer",
-  location: "Buffalo, NY",
+  location: "Chicago, Illinois",
   github: "https://github.com/Sanyami-Naik",
   linkedin: "https://www.linkedin.com/in/sanyaminaik/",
   email: "nsanyami@gmail.com",
@@ -53,7 +53,7 @@ const experience = [
     company: "Idlexperts",
     role: "Product Design Engineer — AI Code Evaluation",
     date: "Sep 2026 — Present",
-    location: "Buffalo, NY",
+    location: "Remote",
     details: [
       "Design and validate Java, Spring Boot, and Python coding assessments for AI-based evaluation workflows.",
       "Review AI-generated code for correctness, reliability, edge cases, and task compliance.",
@@ -651,7 +651,7 @@ function App() {
 
               <div className="code-line indent">
                 <span className="code-property">location:</span>{" "}
-                <span className="code-string">"Buffalo, NY"</span>
+                <span className="code-string">"Chicago, Illinois"</span>
               </div>
 
               <div className="code-line">{"}"};</div>
