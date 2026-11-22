@@ -228,6 +228,22 @@ const projects = [
   },
   {
     id: "04",
+    name: "Cognitively Aware AI Nutrition Chatbot",
+    category: "Generative AI / Conversational AI",
+    description:
+      "Built a context-aware nutrition assistant using Claude and Gradio, combining rule-based nutrient analysis with LLM insights, fuzzy matching across 107 food records, personalized recommendations, and interactive meal-trend visualizations.",
+    tech: [
+      "Python",
+      "Claude API",
+      "Gradio",
+      "RapidFuzz",
+      "Pydantic",
+      "Plotly",
+    ],
+    link: "https://github.com/Sanyami-Naik/cognitive-ai-nutrition-chatbot",
+  },
+  {
+    id: "05",
     name: "Book Recommendation System",
     category: "Machine Learning",
     description:
@@ -237,7 +253,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Book-Recommendation-System",
   },
   {
-    id: "05",
+    id: "06",
     name: "NYC Boroughs Data Visualization",
     category: "Data Visualization",
     description:
