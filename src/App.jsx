@@ -206,8 +206,27 @@ const projects = [
     ],
     link: "https://github.com/Sanyami-Naik/PriorAuthAI",
   },
+  
+ {
+  id: "02",
+  name: "FlightPulse",
+  category: "Distributed Systems / Event Streaming",
+  description:
+    "Built a distributed flight-event processing platform using Spring Boot and Kafka, featuring partitioned event streaming, concurrent consumers, MongoDB persistence, webhook notifications, retry and dead-letter recovery, and real-time observability with Prometheus and Grafana.",
+  tech: [
+    "Java 17",
+    "Spring Boot",
+    "Apache Kafka",
+    "MongoDB",
+    "Docker",
+    "Prometheus",
+    "Grafana",
+  ],
+  link: "https://github.com/Sanyami-Naik/FlightPulse",
+ },
+
   {
-    id: "02",
+    id: "03",
     name: "Hangman Tournament Management",
     category: "Backend Engineering",
     description:
@@ -217,7 +236,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Hangman-Tournament-Management-System",
   },
   {
-    id: "03",
+    id: "04",
     name: "Financial Order Management API",
     category: "FinTech / Backend",
     description:
@@ -227,7 +246,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Financial-Order-Management-API",
   },
   {
-    id: "04",
+    id: "05",
     name: "Cognitively Aware AI Nutrition Chatbot",
     category: "Generative AI / Conversational AI",
     description:
@@ -243,7 +262,7 @@ const projects = [
     link: "https://github.com/Sanyami-Naik/cognitive-ai-nutrition-chatbot",
   },
   {
-    id: "05",
+    id: "06",
     name: "Book Recommendation System",
     category: "Machine Learning",
     description:
@@ -253,7 +272,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Book-Recommendation-System",
   },
   {
-    id: "06",
+    id: "07",
     name: "NYC Boroughs Data Visualization",
     category: "Data Visualization",
     description:
