@@ -1410,3 +1410,33 @@ textarea:focus-visible {
     grid-column: 1 / -1;
   }
 }
+
+/* Project cards: live demo + source code */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 110px;
+  padding: 11px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.demo-link { background: var(--primary); color: #071225; }
+.demo-link:hover { background: #b3d0ff; }
+.repository-link { background: #1d2d45; color: #bfd5f4; border: 1px solid var(--border); }
+.repository-link:hover { background: #293c59; }
+
