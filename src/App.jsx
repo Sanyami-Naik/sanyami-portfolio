@@ -189,8 +189,43 @@ const education = [
 // ========================================
 
 const projects = [
+  
+{
+  id: "01",
+  name: "Maple Court Lost & Found",
+  category: "Java Full Stack / Secure Web Application",
+  description:
+    "Developed a secure lost-and-found platform with resident reporting, staff-managed matching, ownership verification, and pickup notifications, using session authentication, role-based access control, and transactional approval workflows.",
+  tech: [
+    "Java 21",
+    "Spring Boot",
+    "Spring Security",
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "JPA",
+  ],
+  link: "https://github.com/Sanyami-Naik/maple-court-lost-found",
+},
   {
-    id: "01",
+  id: "02",
+  name: "Kestrel Bay Seafood Purchasing Dashboard",
+  category: "Full Stack / Inventory Analytics",
+  description:
+    "Built a full-stack inventory purchasing dashboard with stockout risk projections, excess stock analysis, supplier lead-time calculations, and actionable recommendations using historical demand, purchase orders, and inventory data.",
+  tech: [
+    "Python",
+    "FastAPI",
+    "React",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Pandas",
+  ],
+  link: "https://github.com/Sanyami-Naik/kestrel-bay-inventory",
+},
+
+  {
+    id: "03",
     name: "PriorAuthAI",
     category: "Agentic AI / Healthcare",
     description:
@@ -208,7 +243,7 @@ const projects = [
   },
   
  {
-  id: "02",
+  id: "04",
   name: "FlightPulse",
   category: "Distributed Systems / Event Streaming",
   description:
@@ -226,7 +261,7 @@ const projects = [
  },
 
   {
-    id: "03",
+    id: "05",
     name: "Hangman Tournament Management",
     category: "Backend Engineering",
     description:
@@ -236,7 +271,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Hangman-Tournament-Management-System",
   },
   {
-    id: "04",
+    id: "06",
     name: "Financial Order Management API",
     category: "FinTech / Backend",
     description:
@@ -246,7 +281,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Financial-Order-Management-API",
   },
   {
-    id: "05",
+    id: "07",
     name: "Cognitively Aware AI Nutrition Chatbot",
     category: "Generative AI / Conversational AI",
     description:
@@ -262,7 +297,7 @@ const projects = [
     link: "https://github.com/Sanyami-Naik/cognitive-ai-nutrition-chatbot",
   },
   {
-    id: "06",
+    id: "08",
     name: "Book Recommendation System",
     category: "Machine Learning",
     description:
@@ -272,7 +307,7 @@ const projects = [
       "https://github.com/Sanyami-Naik/Book-Recommendation-System",
   },
   {
-    id: "07",
+    id: "09",
     name: "NYC Boroughs Data Visualization",
     category: "Data Visualization",
     description:
