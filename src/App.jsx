@@ -206,6 +206,7 @@ const projects = [
     "JPA",
   ],
   link: "https://github.com/Sanyami-Naik/maple-court-lost-found",
+  demo: "https://maple-court-lost-found.vercel.app/",
 },
   {
   id: "02",
@@ -222,6 +223,7 @@ const projects = [
     "Pandas",
   ],
   link: "https://github.com/Sanyami-Naik/kestrel-bay-inventory",
+  demo: "https://kestrel-bay-inventory-mocha.vercel.app/",
 },
 
   {
@@ -305,6 +307,7 @@ const projects = [
     tech: ["Python", "Flask", "NumPy", "Machine Learning"],
     link:
       "https://github.com/Sanyami-Naik/Book-Recommendation-System",
+    demo: "https://bookrecommender-u5ji.onrender.com/",
   },
   {
     id: "09",
@@ -927,14 +930,26 @@ function App() {
 
                   <TechTags items={project.tech} />
 
-                  <a
-                    className="project-link"
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    View Repository <span>↗</span>
-                  </a>
+                  <div className="project-links">
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        className="demo-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Live Demo ↗
+                      </a>
+                    )}
+                    <a
+                      href={project.link}
+                      className="repository-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      GitHub ↗
+                    </a>
+                  </div>
                 </article>
               ))}
             </div>
